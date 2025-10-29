@@ -1,0 +1,243 @@
+<resources>
+    <string name="app_name">Waggy</string>
+    <string name="facebook_app_id">894073565562475</string>
+    <string name="facebook_app_name">Waggy</string>
+    <!-- Calendar Screen -->
+    <string name="today_button">Hoy</string>
+    <string name="new_appointment">Nueva cita</string>
+    <string name="previous_month">◀ Mes anterior</string>
+    <string name="next_month">Mes siguiente ▶</string>
+    <string name="no_events">Sin eventos</string>
+    <string name="appointment_created">Cita creada</string>
+
+    <!-- Filter labels -->
+    <string name="filter_medical">Médicas</string>
+    <string name="filter_grooming">Grooming</string>
+    <string name="filter_others">Otros</string>
+
+    <!-- Create Event Dialog -->
+    <string name="dialog_new_appointment">Nueva cita (%1$d/%2$d)</string>
+    <string name="field_title">Título</string>
+    <string name="field_time_optional">Hora (HH:mm) opcional</string>
+    <string name="field_type">Tipo</string>
+    <string name="btn_create">Crear</string>
+    <string name="btn_cancel">Cancelar</string>
+
+    <!-- Event Types -->
+    <string name="event_type_medical">Médica</string>
+    <string name="event_type_grooming">Grooming</string>
+    <string name="event_type_other">Otro</string>
+
+    <!-- Default titles -->
+    <string name="default_title_medical">Cita médica</string>
+    <string name="default_title_grooming">Grooming</string>
+    <string name="default_title_other">Evento</string>
+    <!-- Drawer -->
+    <string name="drawer_calendar_label">Calendario</string>
+    <string name="drawer_calendar_description">Ir al calendario</string>
+
+    <string name="home_new_post_placeholder">¿Qué quieres compartir hoy?</string>
+    <string name="home_no_posts_message">Aún no hay publicaciones</string>
+
+    <!-- MediaPicker -->
+    <string name="select_media_button">Seleccionar medio (imagen o video)</string>
+    <string name="image_preview_description">Previsualización de imagen</string>
+    <string name="unsupported_file_type">Tipo de archivo no soportado</string>
+    <string name="default_file_name">archivo</string>
+
+    <!-- NewPostCard -->
+    <string name="create_post_title">Crear publicación</string>
+    <string name="selected_file_label">Archivo seleccionado: %1$s</string>
+    <string name="post_description_label">Descripción</string>
+    <string name="publish_button">Publicar</string>
+    <string name="error_creating_post">Error al crear la publicación: %1$s</string>
+
+    <!-- PetPostItem -->
+    <string name="post_image_description">Imagen de la publicación</string>
+    <string name="like_button">Like</string>
+    <string name="unlike_button">Unlike</string>
+    <string name="likes_count">%1$d likes</string>
+    <string name="view_comments_button">Ver comentarios</string>
+    <string name="hide_comments_button">Ocultar comentarios</string>
+    <string name="add_comment_placeholder">Añadir un comentario...</string>
+    <string name="send_comment_description">Enviar comentario</string>
+    <string name="comment_username_prefix">%1$s: </string>
+
+    <!-- AdoptionScreen -->
+    <string name="adoption_screen_title">Adopciones disponibles</string>
+    <string name="add_pet_icon_desc">Agregar Mascota</string>
+
+    <!-- AddAdoptionForm -->
+    <string name="add_pet_form_title">Nueva Mascota en Adopción</string>
+    <string name="field_pet_name">Nombre de la Mascota*</string>
+    <string name="field_species">Especie*</string>
+    <string name="field_species_placeholder">Ej: Perro, Gato, Conejo...</string>
+    <string name="field_breed">Raza</string>
+    <string name="field_age">Edad (años)*</string>
+    <string name="field_description">Descripción*</string>
+    <string name="field_neutered">Castrado/Esterilizado</string>
+    <string name="field_vaccines">Tiene vacunas</string>
+    <string name="button_select_image">Seleccionar Imagen*</string>
+    <string name="image_selected">Imagen seleccionada: %1$s</string>
+    <string name="button_add_medical_history">Agregar Historial Médico (Opcional)</string>
+    <string name="file_selected">Archivo seleccionado: %1$s</string>
+    <string name="button_cancel">Cancelar</string>
+    <string name="button_publish">Publicar</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_confirm_adoption_title">Confirmar adopción</string>
+    <string name="dialog_confirm_adoption_message">¿Estás seguro de que esta mascota ha sido adoptada?</string>
+    <string name="button_confirm">Confirmar</string>
+    <string name="dialog_confirm_delete_title">Confirmar eliminación</string>
+    <string name="dialog_confirm_delete_message">¿Estás seguro de que quieres eliminar esta publicación? Esta acción no se puede deshacer.</string>
+    <string name="button_delete">Eliminar</string>
+
+    <!-- AdoptionPetItem -->
+    <string name="label_posted_by">Publicado por: %1$s</string>
+    <string name="icon_desc_adopted">Adoptado</string>
+    <string name="label_adopted">Adoptado</string>
+    <string name="image_content_desc">Imagen de %1$s</string>
+    <string name="label_species_age">%1$s • %2$d años</string>
+    <string name="label_breed">Raza: %1$s</string>
+    <string name="label_neutered">Castrado</string>
+    <string name="label_vaccinated">Vacunado</string>
+    <string name="icon_desc_neutered">Castrado</string>
+    <string name="icon_desc_vaccinated">Vacunado</string>
+    <string name="icon_desc_medical_history">Ver historial médico</string>
+    <string name="button_view_medical_history">Ver historial médico</string>
+    <string name="icon_desc_chat">Iniciar chat</string>
+    <string name="button_contact_for_adoption">Contactar para adopción</string>
+    <string name="label_already_adopted">¡Esta mascota ya encontró un hogar!</string>
+    <string name="icon_desc_edit_post">Editar publicación</string>
+    <string name="icon_desc_delete_post">Eliminar publicación</string>
+    <string name="icon_desc_mark_adopted">Marcar como adoptado</string>
+    <string name="button_edit">Editar</string>
+    <string name="button_mark_as_adopted">Marcar como adoptado</string>
+
+    <!-- EditAdoptionForm -->
+    <string name="dialog_edit_pet_title">Editar Mascota en Adopción</string>
+    <string name="button_change_image">Cambiar Imagen</string>
+    <string name="new_image_selected">Nueva imagen seleccionada: %1$s</string>
+    <string name="button_change_medical_history">Cambiar Historial Médico</string>
+    <string name="new_file_selected">Nuevo archivo seleccionado: %1$s</string>
+    <string name="button_update">Actualizar</string>
+
+    <!-- ChatBotScreen -->
+    <string name="chatbot_title">WaggyBot 🤖🐾</string>
+    <string name="chatbot_back">Volver</string>
+    <string name="chatbot_placeholder">Escribe tu mensaje…</string>
+    <string name="chatbot_send">Enviar</string>
+    <!-- ChatScreen -->
+    <string name="chat_back">Volver</string>
+    <string name="chat_no_messages_icon_desc">Sin mensajes</string>
+    <string name="chat_start_conversation">Inicia la conversación</string>
+    <string name="chat_placeholder">Escribe un mensaje...</string>
+    <string name="chat_send_icon_desc">Enviar mensaje</string>
+
+    <!-- ChatsListScreen -->
+    <string name="chatlist_no_conversations_icon">Sin conversaciones</string>
+    <string name="chatlist_no_conversations">No tienes conversaciones</string>
+    <string name="chatlist_start_chat">¡Comienza a chatear con otros usuarios!</string>
+    <string name="chatlist_user_icon_desc">Icono de usuario</string>
+    <string name="chatlist_yesterday">Ayer</string>
+
+    <!-- HomeScreen -->
+    <string name="home_fab_chatbot_desc">Abrir ChatBot</string>
+
+    <!-- LoginScreen -->
+    <string name="login_title">¡Waggy!\nDonde el amor por las mascotas se vuelve acción en un click</string>
+    <string name="login_email_label">Correo electrónico</string>
+    <string name="login_password_label">Contraseña</string>
+    <string name="login_button">Iniciar sesión</string>
+    <string name="login_create_account">Crear una cuenta</string>
+
+    <!-- PetCareScreen -->
+    <string name="petcare_title">Publicar Recomendación</string>
+    <string name="petcare_back">Volver</string>
+    <string name="petcare_clinics">Clínicas Veterinarias</string>
+    <string name="petcare_add_article">Crear Artículo</string>
+    <string name="petcare_recent_posts">Publicaciones Recientes</string>
+
+    <string name="petcare_new_article">Crear Nuevo Artículo</string>
+    <string name="petcare_article_title">Título del Artículo</string>
+    <string name="petcare_article_content">Contenido del Artículo</string>
+    <string name="petcare_upload_video">Subir Video</string>
+    <string name="petcare_upload_image">Subir Imagen</string>
+    <string name="petcare_upload_doc">Subir Documento</string>
+    <string name="petcare_publish">Publicar</string>
+    <string name="petcare_cancel">Cancelar</string>
+
+    <string name="petcare_rate_article">Califica este artículo</string>
+    <string name="petcare_star">Estrella %1$d</string>
+    <string name="petcare_review_hint">Escribe tu reseña detallada</string>
+    <string name="petcare_send_review">Enviar Reseña</string>
+
+    <!-- Profile Screen -->
+    <string name="profile_image_error">Error al guardar la imagen</string>
+    <string name="profile_image_desc">Foto de perfil</string>
+    <string name="profile_default_icon">Perfil por defecto</string>
+    <string name="profile_name_label">Nombre</string>
+    <string name="profile_username_label">Nombre de usuario</string>
+    <string name="profile_save_changes">Guardar cambios</string>
+    <string name="profile_name_display">Nombre: %1$s</string>
+    <string name="profile_username_display">Usuario: %1$s</string>
+    <string name="profile_edit_button">Editar perfil</string>
+    <string name="profile_add_pet">Añadir Mascota</string>
+    <string name="profile_delete_pet">Eliminar mascota</string>
+
+    <!-- Pet Info -->
+    <string name="profile_pet_type">Tipo: %1$s</string>
+    <string name="profile_pet_breed">Raza: %1$s</string>
+    <string name="profile_pet_age">Edad: %1$s</string>
+    <string name="profile_pet_health">Salud: %1$s</string>
+    <string name="profile_pet_vaccination">Historial de vacunación: %1$s</string>
+
+    <!-- Add Pet Dialog -->
+    <string name="profile_add_pet_title">Agregar nueva mascota</string>
+    <string name="profile_pet_name">Nombre</string>
+    <string name="profile_pet_type_label">Tipo de animal</string>
+    <string name="profile_pet_breed_label">Raza</string>
+    <string name="profile_pet_age_label">Edad</string>
+    <string name="profile_pet_health_label">Salud</string>
+    <string name="profile_pet_vacc_label">Historial de vacunación</string>
+    <string name="profile_add_button">Agregar</string>
+    <string name="profile_cancel">Cancelar</string>
+
+    <!-- Rating Screen -->
+    <string name="rating_title">Calificar a %1$s</string>
+    <string name="rating_service">Servicio: %1$s</string>
+    <string name="rating_question">¿Cómo calificarías tu experiencia?</string>
+    <string name="rating_star_content_desc">Estrella %1$d</string>
+
+    <!-- Feedback text based on rating -->
+    <string name="rating_feedback_poor">¿Qué podría haber mejorado?</string>
+    <string name="rating_feedback_ok">Fue una experiencia aceptable</string>
+    <string name="rating_feedback_good">¡Fue una buena experiencia!</string>
+    <string name="rating_feedback_excellent">¡Excelente experiencia!</string>
+
+    <!-- Review input -->
+    <string name="rating_review_label">Comparte tu experiencia detallada</string>
+    <string name="rating_review_placeholder">Describe cómo fue tu experiencia con %1$s...</string>
+
+    <!-- Thank you section -->
+    <string name="rating_thankyou_label">Marcar como agradecimiento especial</string>
+    <string name="rating_thankyou_notice">Tu agradecimiento especial será destacado en el perfil de %1$s</string>
+
+    <!-- Buttons -->
+    <string name="rating_cancel">Cancelar</string>
+    <string name="rating_submit">Enviar Calificación</string>
+
+    <!-- Register Screen -->
+    <string name="register_title">Registro</string>
+    <string name="register_email_label">Correo electrónico</string>
+    <string name="register_username_label">Nombre de usuario</string>
+    <string name="register_password_label">Contraseña (min. 6 caracteres)</string>
+    <string name="register_confirm_password_label">Confirma Contraseña</string>
+    <string name="register_button">Registrar</string>
+
+    <!-- Error messages -->
+    <string name="register_error_short_password">La contraseña debe tener al menos 6 caracteres</string>
+    <string name="register_error_mismatch">Las contraseñas no coinciden</string>
+
+    <string name="default_web_client_id">1157503906840-mjh4mbi1se3ogb4od3dutqceu6okob9n.apps.googleusercontent.com</string>
+</resources>

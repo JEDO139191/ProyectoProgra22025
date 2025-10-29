@@ -1,0 +1,60 @@
+# --- Archivos del sistema / IDE ---
+*.iml
+.gradle/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Android Studio (configuración del entorno) ---
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+/.idea/deploymentTargetDropDown.xml
+/.idea/gradle.xml
+/.idea/tasks.xml
+/.idea/misc.xml
+
+# --- Archivos generados (no subir) ---
+/build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+.cxx-cache/
+
+# --- Archivos locales / confidenciales ---
+local.properties        
+google-services.json    
+*.keystore              
+*.jks                   
+*.pem
+*.key
+*.crt
+
+# --- Archivos de cache y logs ---
+*.log
+*.tmp
+*.temp
+*.bak
+*.swp
+*.lock
+
+# --- Archivos de empaquetado ---
+*.apk
+*.ap_
+*.aab
+
+# --- Sistema operativo ---
+ehthumbs.db
+desktop.ini
+$RECYCLE.BIN/
+
+# --- Android Profiler ---
+*.hprof
+
+# --- Gradle Wrapper (mantener estos) ---
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
